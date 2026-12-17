@@ -1,0 +1,7 @@
+Structs
+C1: TestType
+C2: TestType
+C3: TestType
+C1.Equals C3: True
+C1 Equals C2 True
+C2 Equals C3: True

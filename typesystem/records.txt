@@ -1,0 +1,12 @@
+/home/noa/Projects/application/csharpconceptplusdesignpatterns/typesystem/Program.cs(34,19): warning CS8618: Non-nullable property 'Name' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable. [/home/noa/Projects/application/csharpconceptplusdesignpatterns/typesystem/typesystem.csproj]
+Records
+C1: TestType { Number = 1, Name = Name }
+C2: TestType { Number = 1, Name = Name }
+C3: TestType { Number = 1, Name = Name }
+c1 == c3 True
+C1.Equals C3: True
+C1 != C3: False
+C1 Equals C2 True
+C1 == C2: True
+C2 == C3: True
+C2 Equals C3: True
