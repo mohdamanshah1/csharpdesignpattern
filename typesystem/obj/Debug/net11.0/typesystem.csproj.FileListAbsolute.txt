@@ -1,0 +1,17 @@
+/data/data/com.termux/files/home/project/application/csharpdesignpattern/typesystem/bin/Debug/net11.0/typesystem
+/data/data/com.termux/files/home/project/application/csharpdesignpattern/typesystem/bin/Debug/net11.0/typesystem.deps.json
+/data/data/com.termux/files/home/project/application/csharpdesignpattern/typesystem/bin/Debug/net11.0/typesystem.runtimeconfig.json
+/data/data/com.termux/files/home/project/application/csharpdesignpattern/typesystem/bin/Debug/net11.0/typesystem.runtimeconfig.dev.json
+/data/data/com.termux/files/home/project/application/csharpdesignpattern/typesystem/bin/Debug/net11.0/typesystem.dll
+/data/data/com.termux/files/home/project/application/csharpdesignpattern/typesystem/bin/Debug/net11.0/typesystem.pdb
+/data/data/com.termux/files/home/project/application/csharpdesignpattern/typesystem/obj/Debug/net11.0/typesystem.GeneratedMSBuildEditorConfig.editorconfig
+/data/data/com.termux/files/home/project/application/csharpdesignpattern/typesystem/obj/Debug/net11.0/typesystem.AssemblyInfoInputs.cache
+/data/data/com.termux/files/home/project/application/csharpdesignpattern/typesystem/obj/Debug/net11.0/typesystem.AssemblyInfo.cs
+/data/data/com.termux/files/home/project/application/csharpdesignpattern/typesystem/obj/Debug/net11.0/typesystem.csproj.CoreCompileInputs.cache
+/data/data/com.termux/files/home/project/application/csharpdesignpattern/typesystem/obj/Debug/net11.0/typesystem.sourcelink.json
+/data/data/com.termux/files/home/project/application/csharpdesignpattern/typesystem/obj/Debug/net11.0/typesystem.dll
+/data/data/com.termux/files/home/project/application/csharpdesignpattern/typesystem/obj/Debug/net11.0/refint/typesystem.dll
+/data/data/com.termux/files/home/project/application/csharpdesignpattern/typesystem/obj/Debug/net11.0/typesystem.pdb
+/data/data/com.termux/files/home/project/application/csharpdesignpattern/typesystem/obj/Debug/net11.0/typesystem.genruntimeconfig.cache
+/data/data/com.termux/files/home/project/application/csharpdesignpattern/typesystem/obj/Debug/net11.0/ref/typesystem.dll
+/data/data/com.termux/files/home/project/application/csharpdesignpattern/typesystem/obj/Debug/net11.0/typesystem.csproj.Up2Date
